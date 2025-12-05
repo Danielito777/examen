@@ -3,6 +3,7 @@ package edu.examen;
 public class Producto {
 	private String nombre;
 	private double precio;
+	private double Producto;
 	public String getNombre() {
 		return nombre;
 	}
@@ -19,5 +20,4 @@ public class Producto {
 	public String toString() {
 		return "Producto [nombre=" + nombre + ", precio=" + precio + "]";
 	}
-	
 }
